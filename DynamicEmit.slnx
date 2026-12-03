@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DynamicEmit/DynamicEmit.csproj" />
+  <Project Path="samples/DynamicEmitSample/DynamicEmitSample.csproj" />
+  <Project Path="tests/DynamicEmitTests/DynamicEmitTests.csproj" Id="29632b82-16f5-42a4-842d-1b277ff75dee" />
+</Solution>
